@@ -73,10 +73,12 @@ footer a{color:#e8c987;text-decoration:none;margin:0 4px}
 .city-tabs a:focus-visible{outline:3px solid #e8c987;outline-offset:2px}
 .city-tabs a.active{background:#000100;border-color:#000100;color:#e8c987}
 @media(max-width:560px){.city-search{padding:13px 18px}.city-tabs{gap:6px}.city-tabs a{font-size:15px;padding:9px 18px}}
+.search-results{margin:0 0 48px}
+[hidden]{display:none!important}
 </style>
 </head>
 <body>
-<div class="aff">제휴 안내: 상품 링크는 쿠팡파트너스·브랜드 커넥트 계정 확인 후 연결합니다.</div>
+<div class="aff">제휴 안내: 이 페이지의 상품 링크는 쿠팡파트너스·브랜드 커넥트 제휴 링크로, 링크를 통해 구매하시면 일정액의 수수료를 제공받을 수 있습니다.</div>
 <header class="hero"><div class="hero-inner">
 <p class="kicker">TRIP · GOLD-QUEEN</p>
 <h1>다음 여행,<br><em>도시부터</em> 골라보세요</h1>
@@ -121,15 +123,37 @@ footer a{color:#e8c987;text-decoration:none;margin:0 4px}
   var status=document.querySelector('.search-status');
   var cards=Array.prototype.slice.call(document.querySelectorAll('.card'));
   var rows=Array.prototype.slice.call(document.querySelectorAll('tbody tr'));
+  var homes=cards.map(function(card){return card.parentNode;});
+  var sections=[];
+  cards.forEach(function(card){var s=card.closest('section');if(s&&sections.indexOf(s)<0)sections.push(s);});
+  var extras=['#compare','.wrap','.notes'].map(function(sel){return document.querySelector(sel);}).filter(Boolean);
+  var results=document.createElement('div');
+  results.className='cards search-results';
+  results.hidden=true;
+  results.setAttribute('aria-label','도시 검색 결과');
+  var searchWrap=input.closest('.city-search-wrap');
+  searchWrap.parentNode.insertBefore(results,searchWrap.nextSibling);
   var CHO=['\u3131','\u3132','\u3134','\u3137','\u3138','\u3139','\u3141','\u3142','\u3143','\u3145','\u3146','\u3147','\u3148','\u3149','\u314a','\u314b','\u314c','\u314d','\u314e'];
   function norm(s){return (s||'').toLowerCase().replace(/\s+/g,'');}
   function chosung(s){var out='';for(var i=0;i<s.length;i++){var c=s.charCodeAt(i);if(c>=0xAC00&&c<=0xD7A3){out+=CHO[Math.floor((c-0xAC00)/588)];}else{out+=s[i];}}return out;}
   function match(text,q){var t=norm(text);return t.indexOf(q)>-1||norm(chosung(text)).indexOf(q)>-1;}
   input.addEventListener('input',function(){
     var q=norm(input.value),visible=0;
-    cards.forEach(function(card){var show=!q||match(card.textContent,q);card.style.display=show?'':'none';if(show)visible++;});
-    rows.forEach(function(row){row.style.display=(!q||match(row.textContent,q))?'':'none';});
-    if(status){status.textContent=!q?'':(visible?('검색 결과 '+visible+'개 도시가 보여요.'):'검색 결과가 없어요. 다른 도시명으로 검색해 보세요.');}
+    if(!q){
+      cards.forEach(function(card,i){card.style.display='';homes[i].appendChild(card);});
+      rows.forEach(function(row){row.style.display='';});
+      sections.forEach(function(s){s.style.display='';});
+      extras.forEach(function(el){el.style.display='';});
+      results.hidden=true;
+      if(status)status.textContent='';
+      return;
+    }
+    cards.forEach(function(card){var show=match(card.textContent,q);card.style.display=show?'':'none';if(show){visible++;results.appendChild(card);}});
+    rows.forEach(function(row){row.style.display=match(row.textContent,q)?'':'none';});
+    sections.forEach(function(s){s.style.display='none';});
+    extras.forEach(function(el){el.style.display='none';});
+    results.hidden=visible===0;
+    if(status){status.textContent=visible?('검색 결과 '+visible+'개 도시가 보여요.'):'검색 결과가 없어요. 다른 도시명으로 검색해 보세요.';}
   });
 })();
 </script>
