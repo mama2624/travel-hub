@@ -60,6 +60,19 @@ footer{background:linear-gradient(180deg,#141414,#000100);color:#cfcfcf;text-ali
 footer .brand{font-size:20px;font-weight:900;color:#fff;letter-spacing:.06em;margin-bottom:8px}
 footer a{color:#e8c987;text-decoration:none;margin:0 4px}
 @media(max-width:560px){.hero{min-height:78vh;padding:84px 18px 68px}main{padding:52px 16px 20px}.cards{grid-template-columns:1fr;gap:22px}.card .photo{height:190px}}
+
+.city-search-wrap{max-width:640px;margin:0 auto 28px;text-align:center}
+.city-search-wrap label{display:block;font-weight:800;margin:0 0 10px;color:#000100}
+.city-search{width:100%;font-size:17px;line-height:1.5;padding:14px 22px;border:2px solid #c9a86a;border-radius:999px;background:#fff;color:#191919;box-shadow:0 6px 24px rgba(20,16,8,.08);-webkit-appearance:none;appearance:none}
+.city-search:focus{outline:3px solid #e8c987;outline-offset:2px;border-color:#000100}
+.city-search::placeholder{color:#8a8172}
+.search-status{min-height:1.6em;margin:10px 0 0;font-size:15px;color:#666}
+.city-tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:0 auto 22px;max-width:760px}
+.city-tabs a{text-decoration:none;font-size:15.5px;font-weight:800;line-height:1.5;padding:9px 22px;border-radius:999px;border:1.5px solid #ddd6c8;color:#333;background:#fff;transition:border-color .2s,transform .2s}
+.city-tabs a:hover{border-color:#c9a86a;transform:translateY(-1px)}
+.city-tabs a:focus-visible{outline:3px solid #e8c987;outline-offset:2px}
+.city-tabs a.active{background:#000100;border-color:#000100;color:#e8c987}
+@media(max-width:560px){.city-search{padding:13px 18px}.city-tabs{gap:6px}.city-tabs a{font-size:15px;padding:9px 18px}}
 </style>
 </head>
 <body>
@@ -72,6 +85,7 @@ footer a{color:#e8c987;text-decoration:none;margin:0 4px}
 
 </div></header>
 <main>
+<div class="city-search-wrap"><label for="citySearch">도시 검색</label><input class="city-search" id="citySearch" type="search" data-city-search placeholder="도시 이름 검색 (예: 부산, 오사카)" autocomplete="off" aria-label="도시 이름 검색"><p class="search-status" aria-live="polite"></p></div>
 <section id="domestic"><div class="sec-head"><p class="eyebrow">DOMESTIC · 국내</p><h2 class="sec">국내 여행</h2><p class="sec-sub">부산·서울·제주. 각 도시마다 총정리, 2박 3일 일정, 숙소 지역, 교통, 총비용·취소 조건을 준비했어요.</p></div>
 <div class="cards">
 <article class="card"><div class="photo"><img src="https://picsum.photos/seed/trip-busan/1200/800" alt="부산 여행 이미지 (예시 사진)"><div class="label"><p class="en">BUSAN · KOREA</p><h3>부산</h3></div></div><div class="body"><p>해운대·광안리·서면 중 어디에 머무느냐에 따라 여행이 달라져요. 바다와 도심을 나눠 보는 일정이에요.</p><nav><a class="main" href="busan/index.html">부산 여행 총정리</a><a href="busan/itinerary.html">2박 3일 일정</a><a href="busan/hotel-area.html">숙소 지역</a><a href="busan/transport.html">교통</a><a href="busan/conditions.html">총비용·취소</a></nav></div></article>
@@ -99,5 +113,25 @@ footer a{color:#e8c987;text-decoration:none;margin:0 4px}
 </div>
 </main>
 <footer><div class="brand">여행 허브</div>trip.gold-queen.com<br><a href="busan/index.html">부산</a> · <a href="seoul/index.html">서울</a> · <a href="osaka/index.html">오사카</a> · <a href="jeju/index.html">제주</a> · <a href="fukuoka/index.html">후쿠오카</a></footer>
+
+<script>
+(function(){
+  var input=document.querySelector('[data-city-search]');
+  if(!input)return;
+  var status=document.querySelector('.search-status');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('.card'));
+  var rows=Array.prototype.slice.call(document.querySelectorAll('tbody tr'));
+  var CHO=['\u3131','\u3132','\u3134','\u3137','\u3138','\u3139','\u3141','\u3142','\u3143','\u3145','\u3146','\u3147','\u3148','\u3149','\u314a','\u314b','\u314c','\u314d','\u314e'];
+  function norm(s){return (s||'').toLowerCase().replace(/\s+/g,'');}
+  function chosung(s){var out='';for(var i=0;i<s.length;i++){var c=s.charCodeAt(i);if(c>=0xAC00&&c<=0xD7A3){out+=CHO[Math.floor((c-0xAC00)/588)];}else{out+=s[i];}}return out;}
+  function match(text,q){var t=norm(text);return t.indexOf(q)>-1||norm(chosung(text)).indexOf(q)>-1;}
+  input.addEventListener('input',function(){
+    var q=norm(input.value),visible=0;
+    cards.forEach(function(card){var show=!q||match(card.textContent,q);card.style.display=show?'':'none';if(show)visible++;});
+    rows.forEach(function(row){row.style.display=(!q||match(row.textContent,q))?'':'none';});
+    if(status){status.textContent=!q?'':(visible?('검색 결과 '+visible+'개 도시가 보여요.'):'검색 결과가 없어요. 다른 도시명으로 검색해 보세요.');}
+  });
+})();
+</script>
 </body>
 </html>

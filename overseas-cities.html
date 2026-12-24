@@ -78,6 +78,19 @@ footer a{color:#e8c987;text-decoration:none;margin:0 4px}
 .hero-tabs a.active{background:#000100;border-color:#e8c987;color:#e8c987}
 .warn{color:#b3261e;font-weight:900}
 .tabs a .warn{margin-left:4px}
+
+.city-search-wrap{max-width:640px;margin:0 auto 28px;text-align:center}
+.city-search-wrap label{display:block;font-weight:800;margin:0 0 10px;color:#000100}
+.city-search{width:100%;font-size:17px;line-height:1.5;padding:14px 22px;border:2px solid #c9a86a;border-radius:999px;background:#fff;color:#191919;box-shadow:0 6px 24px rgba(20,16,8,.08);-webkit-appearance:none;appearance:none}
+.city-search:focus{outline:3px solid #e8c987;outline-offset:2px;border-color:#000100}
+.city-search::placeholder{color:#8a8172}
+.search-status{min-height:1.6em;margin:10px 0 0;font-size:15px;color:#666}
+.city-tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:0 auto 22px;max-width:760px}
+.city-tabs a{text-decoration:none;font-size:15.5px;font-weight:800;line-height:1.5;padding:9px 22px;border-radius:999px;border:1.5px solid #ddd6c8;color:#333;background:#fff;transition:border-color .2s,transform .2s}
+.city-tabs a:hover{border-color:#c9a86a;transform:translateY(-1px)}
+.city-tabs a:focus-visible{outline:3px solid #e8c987;outline-offset:2px}
+.city-tabs a.active{background:#000100;border-color:#000100;color:#e8c987}
+@media(max-width:560px){.city-search{padding:13px 18px}.city-tabs{gap:6px}.city-tabs a{font-size:15px;padding:9px 18px}}
 </style>
 </head>
 <body>
@@ -105,6 +118,12 @@ footer a{color:#e8c987;text-decoration:none;margin:0 4px}
 <a href="japan.html">일본<span class="cnt">2</span></a>
 <a href="china.html">중국<span class="warn" title="여행경보 지역 포함">⚠</span></a>
 </nav>
+<nav class="city-tabs" aria-label="도시">
+<a href="overseas-cities.html" class="active" aria-current="page">전체</a>
+<a href="osaka/index.html">오사카</a>
+<a href="fukuoka/index.html">후쿠오카</a>
+</nav>
+<div class="city-search-wrap"><label for="citySearch">도시 검색</label><input class="city-search" id="citySearch" type="search" data-city-search placeholder="도시 이름 검색 (예: 오사카, 후쿠오카)" autocomplete="off" aria-label="도시 이름 검색"><p class="search-status" aria-live="polite"></p></div>
 <div class="cards" id="cityCards">
 <article class="card"><div class="photo"><img src="https://picsum.photos/seed/trip-osaka/1200/800" alt="오사카 여행 이미지 (예시 사진)"><div class="label"><p class="en">OSAKA · JAPAN</p><h3>오사카</h3></div></div><div class="body"><p>먹거리와 쇼핑, 교토·나라 근교까지 한 번에 묶기 좋아요. 숙소 지역을 먼저 정하면 동선이 훨씬 쉬워져요.</p><nav><a class="main" href="osaka/index.html">오사카 여행 총정리</a><a href="osaka/itinerary.html">2박 3일 일정</a><a href="osaka/hotel-area.html">숙소 지역</a><a href="osaka/transport.html">교통</a><a href="osaka/conditions.html">총비용·취소</a></nav></div></article>
 <article class="card"><div class="photo"><img src="https://picsum.photos/seed/trip-fukuoka/1200/800" alt="후쿠오카 여행 이미지 (예시 사진)"><div class="label"><p class="en">FUKUOKA · JAPAN</p><h3>후쿠오카</h3></div></div><div class="body"><p>공항에서 시내까지 가깝고 온천·먹거리를 짧게 즐기기 좋은 도시예요. 부모님과 2박 3일 일정으로 많이 찾아요.</p><nav><a class="main" href="fukuoka/index.html">후쿠오카 여행 총정리</a><a href="fukuoka/itinerary.html">2박 3일 일정</a><a href="fukuoka/hotel-area.html">숙소 지역</a><a href="fukuoka/transport.html">교통</a><a href="fukuoka/conditions.html">총비용·취소</a></nav></div></article>
@@ -123,5 +142,25 @@ footer a{color:#e8c987;text-decoration:none;margin:0 4px}
 </div>
 </main>
 <footer><div class="brand">여행 허브</div>trip.gold-queen.com<br><a href="index.html">홈</a> · <a href="domestic.html">국내 여행</a> · <a href="overseas.html">해외 여행</a><br><a href="busan/index.html">부산</a> · <a href="seoul/index.html">서울</a> · <a href="osaka/index.html">오사카</a> · <a href="jeju/index.html">제주</a> · <a href="fukuoka/index.html">후쿠오카</a></footer>
+
+<script>
+(function(){
+  var input=document.querySelector('[data-city-search]');
+  if(!input)return;
+  var status=document.querySelector('.search-status');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('.card'));
+  var rows=Array.prototype.slice.call(document.querySelectorAll('tbody tr'));
+  var CHO=['\u3131','\u3132','\u3134','\u3137','\u3138','\u3139','\u3141','\u3142','\u3143','\u3145','\u3146','\u3147','\u3148','\u3149','\u314a','\u314b','\u314c','\u314d','\u314e'];
+  function norm(s){return (s||'').toLowerCase().replace(/\s+/g,'');}
+  function chosung(s){var out='';for(var i=0;i<s.length;i++){var c=s.charCodeAt(i);if(c>=0xAC00&&c<=0xD7A3){out+=CHO[Math.floor((c-0xAC00)/588)];}else{out+=s[i];}}return out;}
+  function match(text,q){var t=norm(text);return t.indexOf(q)>-1||norm(chosung(text)).indexOf(q)>-1;}
+  input.addEventListener('input',function(){
+    var q=norm(input.value),visible=0;
+    cards.forEach(function(card){var show=!q||match(card.textContent,q);card.style.display=show?'':'none';if(show)visible++;});
+    rows.forEach(function(row){row.style.display=(!q||match(row.textContent,q))?'':'none';});
+    if(status){status.textContent=!q?'':(visible?('검색 결과 '+visible+'개 도시가 보여요.'):'검색 결과가 없어요. 다른 도시명으로 검색해 보세요.');}
+  });
+})();
+</script>
 </body>
 </html>
