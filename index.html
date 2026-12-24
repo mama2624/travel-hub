@@ -1,1 +1,192 @@
-<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>여행 허브</title><meta name="description" content="도시별 여행 일정 숙소 교통 조건 정리"><style>body{font-family:sans-serif;max-width:760px;margin:0 auto;padding:16px;line-height:1.85;font-size:17px}table{border-collapse:collapse;width:100%}th,td{border:1px solid #ccc;padding:8px}th{background:#e8e8e8}.wrap{overflow-x:auto}.disc{background:#f5f5f5;padding:12px}.aff{background:#fff8e1;padding:12px}</style></head><body><div class="aff">제휴 안내: 상품 링크는 쿠팡파트너스·브랜드 커넥트 계정 확인 후 연결합니다.</div><h1>여행 허브 — 도시별 일정·숙소·교통·조건</h1><p>후쿠오카·오사카·제주·부산·서울 5개 도시를 도시당 5개 페이지로 정리했습니다.</p><ul><li><a href="fukuoka/index.html">후쿠오카 여행 총정리</a></li><li><a href="osaka/index.html">오사카 여행 총정리</a></li><li><a href="jeju/index.html">제주 여행 총정리</a></li><li><a href="busan/index.html">부산 여행 총정리</a></li><li><a href="seoul/index.html">서울 여행 총정리</a></li></ul><div class="disc">면책: 정보 제공용이며 예약 전 공식 출처에서 최종 확인하세요.</div></body></html>
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>여행 허브 — 도시별 일정·숙소·교통·조건</title>
+<meta name="description" content="후쿠오카·오사카·제주·부산·서울 5개 도시를 일정·숙소·교통·조건까지 도시당 5개 페이지로 정리한 여행 허브예요.">
+<style>
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Malgun Gothic","Apple SD Gothic Neo",sans-serif;
+    font-size:17px;line-height:1.85;color:#1a1a1a;background:#fafafa;
+    margin:0;padding:0;word-break:keep-all;
+  }
+  a{color:#000100}
+  /* 제휴 안내 */
+  .aff{background:#fff8e1;border-bottom:1px solid #f0e0a8;padding:10px 16px;font-size:14px;line-height:1.6;text-align:center;color:#5a4a00}
+  /* 히어로 */
+  .hero{
+    background:#000100;color:#fff;text-align:center;
+    padding:64px 20px 56px;
+  }
+  .hero .kicker{font-size:14px;letter-spacing:.35em;color:#c9a86a;margin:0 0 14px;font-weight:700}
+  .hero h1{font-size:clamp(30px,7vw,46px);line-height:1.3;margin:0 0 16px;font-weight:800}
+  .hero p{max-width:620px;margin:0 auto;color:#e8e8e8;font-size:17px}
+  .hero .stats{
+    display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:28px;
+  }
+  .hero .stats span{
+    border:1px solid rgba(255,255,255,.35);border-radius:999px;
+    padding:4px 16px;font-size:14px;color:#fff;
+  }
+  main{max-width:960px;margin:0 auto;padding:36px 16px 20px}
+  h2.sec{font-size:24px;margin:0 0 6px;padding-left:12px;border-left:6px solid #000100;line-height:1.4}
+  p.sec-sub{color:#555;margin:0 0 22px;padding-left:18px}
+  /* 도시 카드 */
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin:0 0 44px}
+  .card{
+    background:#fff;border:1px solid #e3e3e3;border-radius:16px;overflow:hidden;
+    box-shadow:0 2px 10px rgba(0,0,0,.05);display:flex;flex-direction:column;
+  }
+  .card .top{background:#000100;color:#fff;padding:22px 20px 18px}
+  .card .top .en{font-size:12px;letter-spacing:.3em;color:#c9a86a;font-weight:700;margin:0 0 4px}
+  .card .top h3{font-size:26px;margin:0;line-height:1.35}
+  .card .body{padding:16px 20px 20px;flex:1;display:flex;flex-direction:column}
+  .card .body p{margin:0 0 16px;color:#333}
+  .card nav{margin-top:auto;display:flex;flex-wrap:wrap;gap:8px}
+  .card nav a{
+    text-decoration:none;font-size:14px;line-height:1.5;
+    border:1px solid #000100;border-radius:999px;padding:5px 13px;color:#000100;background:#fff;
+  }
+  .card nav a.main{background:#000100;color:#fff;font-weight:700}
+  /* 표 */
+  .wrap{overflow-x:auto;margin:0 0 44px;-webkit-overflow-scrolling:touch}
+  table{border-collapse:collapse;width:100%;min-width:560px;background:#fff;font-size:16px}
+  th,td{border:1px solid #bdbdbd;padding:10px 12px;text-align:left;vertical-align:top}
+  th{background:#e8e8e8;color:#000100;font-weight:800}
+  /* 안내·면책 */
+  .note{background:#fff;border:1px solid #e3e3e3;border-left:6px solid #000100;border-radius:8px;padding:16px 18px;margin:0 0 18px}
+  .note p{margin:0}
+  footer{background:#000100;color:#cfcfcf;text-align:center;padding:30px 16px;font-size:14px;line-height:1.7}
+  footer a{color:#fff}
+  @media (max-width:560px){
+    .hero{padding:48px 16px 42px}
+    main{padding:28px 14px 14px}
+    .cards{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+<div class="aff">제휴 안내: 상품 링크는 쿠팡파트너스·브랜드 커넥트 계정 확인 후 연결합니다.</div>
+
+<header class="hero">
+  <p class="kicker">TRIP · GOLD-QUEEN</p>
+  <h1>여행 허브</h1>
+  <p>도시별 일정·숙소·교통·조건을 한곳에 정리했어요.<br>가려는 도시를 고르면 총정리부터 총비용·취소 조건까지 순서대로 볼 수 있어요.</p>
+  <div class="stats">
+    <span>도시 5곳</span><span>도시당 5페이지</span><span>일정 · 숙소 · 교통 · 조건</span>
+  </div>
+</header>
+
+<main>
+  <h2 class="sec">도시 고르기</h2>
+  <p class="sec-sub">각 도시마다 총정리, 2박 3일 일정, 숙소 지역, 교통, 총비용·취소 조건 5페이지를 준비했어요.</p>
+
+  <div class="cards">
+    <article class="card">
+      <div class="top"><p class="en">FUKUOKA · JAPAN</p><h3>후쿠오카</h3></div>
+      <div class="body">
+        <p>공항에서 시내까지 가깝고 온천·먹거리를 짧게 즐기기 좋은 도시예요. 부모님과 2박 3일 일정으로 많이 찾아요.</p>
+        <nav>
+          <a class="main" href="fukuoka/index.html">후쿠오카 여행 총정리</a>
+          <a href="fukuoka/itinerary.html">2박 3일 일정</a>
+          <a href="fukuoka/hotel-area.html">숙소 지역</a>
+          <a href="fukuoka/transport.html">교통</a>
+          <a href="fukuoka/conditions.html">총비용·취소</a>
+        </nav>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="top"><p class="en">OSAKA · JAPAN</p><h3>오사카</h3></div>
+      <div class="body">
+        <p>먹거리와 쇼핑, 교토·나라 근교까지 한 번에 묶기 좋아요. 숙소 지역을 먼저 정하면 동선이 훨씬 쉬워져요.</p>
+        <nav>
+          <a class="main" href="osaka/index.html">오사카 여행 총정리</a>
+          <a href="osaka/itinerary.html">2박 3일 일정</a>
+          <a href="osaka/hotel-area.html">숙소 지역</a>
+          <a href="osaka/transport.html">교통</a>
+          <a href="osaka/conditions.html">총비용·취소</a>
+        </nav>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="top"><p class="en">JEJU · KOREA</p><h3>제주</h3></div>
+      <div class="body">
+        <p>렌터카 동선과 숙소 위치가 여행 만족도를 좌우해요. 동·서·남 권역을 나눠 일정 짜는 법을 정리했어요.</p>
+        <nav>
+          <a class="main" href="jeju/index.html">제주 여행 총정리</a>
+          <a href="jeju/itinerary.html">2박 3일 일정</a>
+          <a href="jeju/hotel-area.html">숙소 지역</a>
+          <a href="jeju/transport.html">교통</a>
+          <a href="jeju/conditions.html">총비용·취소</a>
+        </nav>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="top"><p class="en">BUSAN · KOREA</p><h3>부산</h3></div>
+      <div class="body">
+        <p>해운대·광안리·서면 중 어디에 머무느냐에 따라 여행이 달라져요. 바다와 도심을 나눠 보는 일정이에요.</p>
+        <nav>
+          <a class="main" href="busan/index.html">부산 여행 총정리</a>
+          <a href="busan/itinerary.html">2박 3일 일정</a>
+          <a href="busan/hotel-area.html">숙소 지역</a>
+          <a href="busan/transport.html">교통</a>
+          <a href="busan/conditions.html">총비용·취소</a>
+        </nav>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="top"><p class="en">SEOUL · KOREA</p><h3>서울</h3></div>
+      <div class="body">
+        <p>궁궐·한강·카페 골목까지, 처음 오는 분도 동선만 잘 잡으면 알차게 돌아볼 수 있어요.</p>
+        <nav>
+          <a class="main" href="seoul/index.html">서울 여행 총정리</a>
+          <a href="seoul/itinerary.html">2박 3일 일정</a>
+          <a href="seoul/hotel-area.html">숙소 지역</a>
+          <a href="seoul/transport.html">교통</a>
+          <a href="seoul/conditions.html">총비용·취소</a>
+        </nav>
+      </div>
+    </article>
+  </div>
+
+  <h2 class="sec">도시별 한눈에 보기</h2>
+  <p class="sec-sub">어디부터 볼지 고민되면 아래 표에서 여행 스타일에 맞는 도시를 골라보세요.</p>
+
+  <div class="wrap">
+    <table>
+      <thead>
+        <tr><th>도시</th><th>이런 여행에 맞아요</th><th>먼저 볼 페이지</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><a href="fukuoka/index.html">후쿠오카</a></td><td>온천·먹거리, 짧은 일정, 부모님 여행</td><td><a href="fukuoka/itinerary.html">2박 3일 일정</a></td></tr>
+        <tr><td><a href="osaka/index.html">오사카</a></td><td>먹거리·쇼핑, 교토·나라 근교</td><td><a href="osaka/hotel-area.html">숙소 지역</a></td></tr>
+        <tr><td><a href="jeju/index.html">제주</a></td><td>렌터카 드라이브, 자연·카페</td><td><a href="jeju/transport.html">교통</a></td></tr>
+        <tr><td><a href="busan/index.html">부산</a></td><td>바다·야경, 주말 2박 3일</td><td><a href="busan/itinerary.html">2박 3일 일정</a></td></tr>
+        <tr><td><a href="seoul/index.html">서울</a></td><td>궁궐·한강·카페, 처음 오는 여행</td><td><a href="seoul/index.html">서울 여행 총정리</a></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="note">
+    <p><strong>읽는 순서:</strong> 도시 총정리 → 2박 3일 일정 → 숙소 지역 → 교통 → 총비용·취소 조건 순으로 보시면 예약 전에 확인할 것들이 빠지지 않아요.</p>
+  </div>
+  <div class="note">
+    <p><strong>면책:</strong> 이 페이지는 정보 제공용이에요. 가격·일정·취소 조건은 바뀔 수 있으니 예약 전 공식 출처와 판매 페이지에서 최종 확인해 주세요.</p>
+  </div>
+</main>
+
+<footer>
+  여행 허브 · trip.gold-queen.com<br>
+  <a href="fukuoka/index.html">후쿠오카</a> · <a href="osaka/index.html">오사카</a> · <a href="jeju/index.html">제주</a> · <a href="busan/index.html">부산</a> · <a href="seoul/index.html">서울</a>
+</footer>
+
+</body>
+</html>
