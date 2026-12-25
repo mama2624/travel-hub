@@ -77,6 +77,12 @@ footer a{color:#e8c987;text-decoration:none;margin:0 4px}
 .hero-tabs a{text-decoration:none;font-size:15.5px;font-weight:800;line-height:1.5;padding:9px 20px;border-radius:999px;border:1.5px solid rgba(255,255,255,.7);color:#fff;background:rgba(0,1,0,.35);backdrop-filter:blur(6px)}
 .hero-tabs a:hover{border-color:#e8c987;color:#e8c987}
 .hero-tabs a.active{background:#000100;border-color:#e8c987;color:#e8c987}
+.hero-cities-label{font-size:13px;letter-spacing:.28em;color:#e8c987;font-weight:800;margin:-14px 0 14px}
+.hero-tabs a.ready{background:linear-gradient(135deg,#e8c987,#c9a86a);border-color:#e8c987;color:#1a1405;box-shadow:0 8px 22px rgba(201,168,106,.4)}
+.hero-tabs a.ready:hover{color:#1a1405;border-color:#fff}
+.hero-tabs .soon{display:inline-block;font-size:15.5px;font-weight:800;line-height:1.5;padding:9px 20px;border-radius:999px;border:1.5px dashed rgba(255,255,255,.55);color:rgba(255,255,255,.78);background:rgba(0,1,0,.28);backdrop-filter:blur(6px)}
+.hero-tabs .soon small{font-size:12px;font-weight:700;opacity:.85;margin-left:5px}
+@media(max-width:560px){.hero-tabs{gap:6px}.hero-tabs a,.hero-tabs .soon{font-size:15px;padding:9px 16px}}
 .warn{color:#b3261e;font-weight:900}
 .tabs a .warn{margin-left:4px}
 
@@ -102,6 +108,12 @@ table{font-size:16.5px}
 <p class="kicker">OVERSEAS · 해외</p>
 <h1>오세아니아 여행,<br><em>곧</em> 준비할게요</h1>
 <p class="lead">오세아니아 도시 페이지를 순서대로 추가할게요.</p>
+<p class="hero-cities-label">오세아니아 대표 지역</p>
+<nav class="hero-tabs hero-cities" aria-label="오세아니아 대표 지역">
+<span class="soon" aria-disabled="true">괌·사이판<small>준비 중</small></span>
+<span class="soon" aria-disabled="true">뉴질랜드<small>준비 중</small></span>
+<span class="soon" aria-disabled="true">호주<small>준비 중</small></span>
+</nav>
 </div></header>
 <main>
 <section><div class="sec-head"><p class="eyebrow">REGIONS</p><h2 class="sec">권역을 골라보세요</h2><p class="sec-sub">탭을 누르면 새 페이지로 이동해요. ⚠는 여행경보 지역이 포함된 권역이에요.</p></div><nav class="tabs" aria-label="권역">
