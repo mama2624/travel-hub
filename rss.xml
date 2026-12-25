@@ -1,0 +1,564 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>골드퀸 여행노트</title>
+    <link>https://trip.gold-queen.com/</link>
+    <description>국내 여행과 해외 여행으로 나눠 일정·숙소·교통·조건까지 도시별로 정리한 골드퀸 여행노트예요.</description>
+    <language>ko</language>
+    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <atom:link href="https://trip.gold-queen.com/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>골드퀸 여행노트 — 도시별 일정·숙소·교통·조건</title>
+      <link>https://trip.gold-queen.com/</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>국내 여행과 해외 여행으로 나눠 일정·숙소·교통·조건까지 도시별로 정리한 골드퀸 여행노트예요.</description>
+    </item>
+    <item>
+      <title>국내 여행 — 강릉·경주·부산·서울·여수·인천·제주 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/domestic.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/domestic.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>강릉·경주·부산·서울·여수·인천·제주 국내 여행을 일정·숙소·교통·총비용·취소 조건까지 도시별로 정리했어요.</description>
+    </item>
+    <item>
+      <title>해외 여행 — 상하이·오사카·타이베이·후쿠오카 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/overseas.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/overseas.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>상하이·오사카·타이베이·후쿠오카 해외 여행을 일정·숙소·교통·총비용·취소 조건까지 도시별로 정리했어요.</description>
+    </item>
+    <item>
+      <title>미주 여행 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/americas.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/americas.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>미주 여행을 일정·숙소·교통·총비용·취소 조건까지 정리했어요.</description>
+    </item>
+    <item>
+      <title>부산 총비용·취소 조건 — 핵심만 정리</title>
+      <link>https://trip.gold-queen.com/busan/conditions.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/busan/conditions.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>부산 총비용·취소 조건 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했습니다.</description>
+    </item>
+    <item>
+      <title>부산 숙소 지역 비교 — 핵심만 정리</title>
+      <link>https://trip.gold-queen.com/busan/hotel-area.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/busan/hotel-area.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>부산 숙소 지역 비교 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했습니다.</description>
+    </item>
+    <item>
+      <title>부산 여행 총정리 — 핵심만 정리</title>
+      <link>https://trip.gold-queen.com/busan/index.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/busan/index.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>부산 여행 총정리 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했습니다.</description>
+    </item>
+    <item>
+      <title>부산 2박3일 일정 — 핵심만 정리</title>
+      <link>https://trip.gold-queen.com/busan/itinerary.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/busan/itinerary.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>부산 2박3일 일정 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했습니다.</description>
+    </item>
+    <item>
+      <title>부산 공항·교통 이동 — 핵심만 정리</title>
+      <link>https://trip.gold-queen.com/busan/transport.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/busan/transport.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>부산 공항·교통 이동 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했습니다.</description>
+    </item>
+    <item>
+      <title>중국 여행 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/china.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/china.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>상하이 여행을 일정·숙소·교통·총비용·취소 조건까지 도시별로 정리했어요.</description>
+    </item>
+    <item>
+      <title>충청 여행 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/chungcheong.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/chungcheong.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>충청 여행을 일정·숙소·교통·총비용·취소 조건까지 정리했어요.</description>
+    </item>
+    <item>
+      <title>국내 도시 고르기 — 강릉·경주·부산·서울·여수·인천·제주 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/domestic-cities.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/domestic-cities.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>국내 도시 고르기 — 강릉·경주·부산·서울·여수·인천·제주 여행을 일정·숙소·교통·총비용·취소 조건까지 도시별로 정리했어요.</description>
+    </item>
+    <item>
+      <title>국내 권역별 고르기 — 강원·경상·서울·경기·전라·제주·충청 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/domestic-regions.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/domestic-regions.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>국내 여행 권역별 고르기 — 강원·경상·서울·경기·전라·제주·충청 권역을 골라 도시 여행 정보를 확인하세요.</description>
+    </item>
+    <item>
+      <title>동아시아 여행 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/east-asia.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/east-asia.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>동아시아 여행을 일정·숙소·교통·총비용·취소 조건까지 정리했어요.</description>
+    </item>
+    <item>
+      <title>유럽 여행 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/europe.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/europe.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>유럽 여행을 일정·숙소·교통·총비용·취소 조건까지 정리했어요.</description>
+    </item>
+    <item>
+      <title>후쿠오카 여행 — 일정·숙소·교통·조건 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/fukuoka.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/fukuoka.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>후쿠오카 여행 총정리, 2박 3일 일정, 숙소 지역, 교통, 총비용·취소 조건을 정리했어요.</description>
+    </item>
+    <item>
+      <title>후쿠오카 총비용·취소 조건 — 핵심만 정리</title>
+      <link>https://trip.gold-queen.com/fukuoka/conditions.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/fukuoka/conditions.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>후쿠오카 총비용·취소 조건 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했습니다.</description>
+    </item>
+    <item>
+      <title>후쿠오카 숙소 지역 비교 — 핵심만 정리</title>
+      <link>https://trip.gold-queen.com/fukuoka/hotel-area.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/fukuoka/hotel-area.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>후쿠오카 숙소 지역 비교 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했습니다.</description>
+    </item>
+    <item>
+      <title>후쿠오카 여행 총정리 — 핵심만 정리</title>
+      <link>https://trip.gold-queen.com/fukuoka/index.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/fukuoka/index.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>후쿠오카 여행 총정리 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했습니다.</description>
+    </item>
+    <item>
+      <title>후쿠오카 2박3일 일정 — 핵심만 정리</title>
+      <link>https://trip.gold-queen.com/fukuoka/itinerary.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/fukuoka/itinerary.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>후쿠오카 2박3일 일정 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했습니다.</description>
+    </item>
+    <item>
+      <title>후쿠오카 공항·교통 이동 — 핵심만 정리</title>
+      <link>https://trip.gold-queen.com/fukuoka/transport.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/fukuoka/transport.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>후쿠오카 공항·교통 이동 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했습니다.</description>
+    </item>
+    <item>
+      <title>강릉 총비용·취소 조건 — 핵심만 정리 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/gangneung/conditions.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/gangneung/conditions.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>강릉 총비용·취소 조건 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했어요.</description>
+    </item>
+    <item>
+      <title>강릉 숙소 지역 비교 — 핵심만 정리 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/gangneung/hotel-area.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/gangneung/hotel-area.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>강릉 숙소 지역 비교 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했어요.</description>
+    </item>
+    <item>
+      <title>강릉 여행 총정리 — 핵심만 정리 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/gangneung/index.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/gangneung/index.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>강릉 여행 총정리 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했어요.</description>
+    </item>
+    <item>
+      <title>강릉 2박 3일 일정 — 핵심만 정리 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/gangneung/itinerary.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/gangneung/itinerary.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>강릉 2박 3일 일정 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했어요.</description>
+    </item>
+    <item>
+      <title>강릉 교통 이동 — 핵심만 정리 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/gangneung/transport.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/gangneung/transport.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>강릉 교통 이동 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했어요.</description>
+    </item>
+    <item>
+      <title>강원 여행 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/gangwon.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/gangwon.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>강원 여행을 일정·숙소·교통·총비용·취소 조건까지 정리했어요.</description>
+    </item>
+    <item>
+      <title>경주 총비용·취소 조건 — 핵심만 정리 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/gyeongju/conditions.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/gyeongju/conditions.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>경주 총비용·취소 조건 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했어요.</description>
+    </item>
+    <item>
+      <title>경주 숙소 지역 비교 — 핵심만 정리 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/gyeongju/hotel-area.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/gyeongju/hotel-area.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>경주 숙소 지역 비교 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했어요.</description>
+    </item>
+    <item>
+      <title>경주 여행 총정리 — 핵심만 정리 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/gyeongju/index.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/gyeongju/index.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>경주 여행 총정리 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했어요.</description>
+    </item>
+    <item>
+      <title>경주 2박 3일 일정 — 핵심만 정리 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/gyeongju/itinerary.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/gyeongju/itinerary.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>경주 2박 3일 일정 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했어요.</description>
+    </item>
+    <item>
+      <title>경주 교통 이동 — 핵심만 정리 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/gyeongju/transport.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/gyeongju/transport.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>경주 교통 이동 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했어요.</description>
+    </item>
+    <item>
+      <title>경상 여행 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/gyeongsang.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/gyeongsang.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>경상 여행을 일정·숙소·교통·총비용·취소 조건까지 정리했어요.</description>
+    </item>
+    <item>
+      <title>인천 총비용·취소 조건 — 핵심만 정리 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/incheon/conditions.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/incheon/conditions.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>인천 총비용·취소 조건 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했어요.</description>
+    </item>
+    <item>
+      <title>인천 숙소 지역 비교 — 핵심만 정리 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/incheon/hotel-area.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/incheon/hotel-area.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>인천 숙소 지역 비교 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했어요.</description>
+    </item>
+    <item>
+      <title>인천 여행 총정리 — 핵심만 정리 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/incheon/index.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/incheon/index.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>인천 여행 총정리 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했어요.</description>
+    </item>
+    <item>
+      <title>인천 2박 3일 일정 — 핵심만 정리 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/incheon/itinerary.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/incheon/itinerary.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>인천 2박 3일 일정 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했어요.</description>
+    </item>
+    <item>
+      <title>인천 교통 이동 — 핵심만 정리 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/incheon/transport.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/incheon/transport.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>인천 교통 이동 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했어요.</description>
+    </item>
+    <item>
+      <title>일본 여행 — 오사카·후쿠오카 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/japan.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/japan.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>일본 오사카·후쿠오카 여행을 일정·숙소·교통·총비용·취소 조건까지 도시별로 정리했어요.</description>
+    </item>
+    <item>
+      <title>제주 여행 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/jeju-region.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/jeju-region.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>제주 여행을 일정·숙소·교통·총비용·취소 조건까지 정리했어요.</description>
+    </item>
+    <item>
+      <title>제주 총비용·취소 조건 — 핵심만 정리</title>
+      <link>https://trip.gold-queen.com/jeju/conditions.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/jeju/conditions.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>제주 총비용·취소 조건 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했습니다.</description>
+    </item>
+    <item>
+      <title>제주 숙소 지역 비교 — 핵심만 정리</title>
+      <link>https://trip.gold-queen.com/jeju/hotel-area.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/jeju/hotel-area.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>제주 숙소 지역 비교 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했습니다.</description>
+    </item>
+    <item>
+      <title>제주 여행 총정리 — 핵심만 정리</title>
+      <link>https://trip.gold-queen.com/jeju/index.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/jeju/index.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>제주 여행 총정리 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했습니다.</description>
+    </item>
+    <item>
+      <title>제주 2박3일 일정 — 핵심만 정리</title>
+      <link>https://trip.gold-queen.com/jeju/itinerary.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/jeju/itinerary.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>제주 2박3일 일정 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했습니다.</description>
+    </item>
+    <item>
+      <title>제주 공항·교통 이동 — 핵심만 정리</title>
+      <link>https://trip.gold-queen.com/jeju/transport.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/jeju/transport.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>제주 공항·교통 이동 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했습니다.</description>
+    </item>
+    <item>
+      <title>전라 여행 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/jeolla.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/jeolla.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>전라 여행을 일정·숙소·교통·총비용·취소 조건까지 정리했어요.</description>
+    </item>
+    <item>
+      <title>오세아니아 여행 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/oceania.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/oceania.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>오세아니아 여행을 일정·숙소·교통·총비용·취소 조건까지 정리했어요.</description>
+    </item>
+    <item>
+      <title>오사카 여행 — 일정·숙소·교통·조건 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/osaka.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/osaka.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>오사카 여행 총정리, 2박 3일 일정, 숙소 지역, 교통, 총비용·취소 조건을 정리했어요.</description>
+    </item>
+    <item>
+      <title>오사카 총비용·취소 조건 — 핵심만 정리</title>
+      <link>https://trip.gold-queen.com/osaka/conditions.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/osaka/conditions.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>오사카 총비용·취소 조건 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했습니다.</description>
+    </item>
+    <item>
+      <title>오사카 숙소 지역 비교 — 핵심만 정리</title>
+      <link>https://trip.gold-queen.com/osaka/hotel-area.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/osaka/hotel-area.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>오사카 숙소 지역 비교 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했습니다.</description>
+    </item>
+    <item>
+      <title>오사카 여행 총정리 — 핵심만 정리</title>
+      <link>https://trip.gold-queen.com/osaka/index.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/osaka/index.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>오사카 여행 총정리 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했습니다.</description>
+    </item>
+    <item>
+      <title>오사카 2박3일 일정 — 핵심만 정리</title>
+      <link>https://trip.gold-queen.com/osaka/itinerary.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/osaka/itinerary.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>오사카 2박3일 일정 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했습니다.</description>
+    </item>
+    <item>
+      <title>오사카 공항·교통 이동 — 핵심만 정리</title>
+      <link>https://trip.gold-queen.com/osaka/transport.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/osaka/transport.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>오사카 공항·교통 이동 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했습니다.</description>
+    </item>
+    <item>
+      <title>해외 도시 고르기 — 상하이·오사카·타이베이·후쿠오카 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/overseas-cities.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/overseas-cities.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>해외 도시 고르기 — 상하이·오사카·타이베이·후쿠오카 여행을 일정·숙소·교통·총비용·취소 조건까지 도시별로 정리했어요.</description>
+    </item>
+    <item>
+      <title>해외 권역별 고르기 — 동남아시아·동아시아·미주·오세아니아·유럽 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/overseas-regions.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/overseas-regions.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>해외 여행 권역별 고르기 — 동남아시아·동아시아·미주·오세아니아·유럽 권역을 골라 도시 여행 정보를 확인하세요. ⚠는 여행경보 지역 포함 표시예요.</description>
+    </item>
+    <item>
+      <title>도시 검색 결과 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/search.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/search.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>검색한 도시를 모아 보여주는 골드퀸 여행노트 도시 검색 결과 페이지예요.</description>
+    </item>
+    <item>
+      <title>서울·경기 여행 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/seoul-gyeonggi.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/seoul-gyeonggi.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>서울·경기 여행을 일정·숙소·교통·총비용·취소 조건까지 정리했어요.</description>
+    </item>
+    <item>
+      <title>서울 총비용·취소 조건 — 핵심만 정리</title>
+      <link>https://trip.gold-queen.com/seoul/conditions.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/seoul/conditions.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>서울 총비용·취소 조건 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했습니다.</description>
+    </item>
+    <item>
+      <title>서울 숙소 지역 비교 — 핵심만 정리</title>
+      <link>https://trip.gold-queen.com/seoul/hotel-area.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/seoul/hotel-area.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>서울 숙소 지역 비교 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했습니다.</description>
+    </item>
+    <item>
+      <title>서울 여행 총정리 — 핵심만 정리</title>
+      <link>https://trip.gold-queen.com/seoul/index.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/seoul/index.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>서울 여행 총정리 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했습니다.</description>
+    </item>
+    <item>
+      <title>서울 2박3일 일정 — 핵심만 정리</title>
+      <link>https://trip.gold-queen.com/seoul/itinerary.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/seoul/itinerary.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>서울 2박3일 일정 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했습니다.</description>
+    </item>
+    <item>
+      <title>서울 공항·교통 이동 — 핵심만 정리</title>
+      <link>https://trip.gold-queen.com/seoul/transport.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/seoul/transport.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>서울 공항·교통 이동 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했습니다.</description>
+    </item>
+    <item>
+      <title>상하이 총비용·취소 조건 — 핵심만 정리 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/shanghai/conditions.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/shanghai/conditions.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>상하이 총비용·취소 조건 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했어요.</description>
+    </item>
+    <item>
+      <title>상하이 숙소 지역 비교 — 핵심만 정리 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/shanghai/hotel-area.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/shanghai/hotel-area.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>상하이 숙소 지역 비교 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했어요.</description>
+    </item>
+    <item>
+      <title>상하이 여행 총정리 — 핵심만 정리 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/shanghai/index.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/shanghai/index.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>상하이 여행 총정리 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했어요.</description>
+    </item>
+    <item>
+      <title>상하이 2박 3일 일정 — 핵심만 정리 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/shanghai/itinerary.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/shanghai/itinerary.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>상하이 2박 3일 일정 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했어요.</description>
+    </item>
+    <item>
+      <title>상하이 교통 이동 — 핵심만 정리 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/shanghai/transport.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/shanghai/transport.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>상하이 교통 이동 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했어요.</description>
+    </item>
+    <item>
+      <title>동남아시아 여행 ⚠ | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/southeast-asia.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/southeast-asia.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>동남아시아 여행을 일정·숙소·교통·총비용·취소 조건까지 정리했어요.</description>
+    </item>
+    <item>
+      <title>타이베이 총비용·취소 조건 — 핵심만 정리 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/taipei/conditions.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/taipei/conditions.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>타이베이 총비용·취소 조건 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했어요.</description>
+    </item>
+    <item>
+      <title>타이베이 숙소 지역 비교 — 핵심만 정리 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/taipei/hotel-area.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/taipei/hotel-area.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>타이베이 숙소 지역 비교 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했어요.</description>
+    </item>
+    <item>
+      <title>타이베이 여행 총정리 — 핵심만 정리 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/taipei/index.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/taipei/index.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>타이베이 여행 총정리 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했어요.</description>
+    </item>
+    <item>
+      <title>타이베이 2박 3일 일정 — 핵심만 정리 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/taipei/itinerary.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/taipei/itinerary.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>타이베이 2박 3일 일정 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했어요.</description>
+    </item>
+    <item>
+      <title>타이베이 교통 이동 — 핵심만 정리 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/taipei/transport.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/taipei/transport.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>타이베이 교통 이동 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했어요.</description>
+    </item>
+    <item>
+      <title>대만 여행 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/taiwan.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/taiwan.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>타이베이 여행을 일정·숙소·교통·총비용·취소 조건까지 도시별로 정리했어요.</description>
+    </item>
+    <item>
+      <title>여수 총비용·취소 조건 — 핵심만 정리 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/yeosu/conditions.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/yeosu/conditions.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>여수 총비용·취소 조건 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했어요.</description>
+    </item>
+    <item>
+      <title>여수 숙소 지역 비교 — 핵심만 정리 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/yeosu/hotel-area.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/yeosu/hotel-area.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>여수 숙소 지역 비교 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했어요.</description>
+    </item>
+    <item>
+      <title>여수 여행 총정리 — 핵심만 정리 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/yeosu/index.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/yeosu/index.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>여수 여행 총정리 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했어요.</description>
+    </item>
+    <item>
+      <title>여수 2박 3일 일정 — 핵심만 정리 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/yeosu/itinerary.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/yeosu/itinerary.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>여수 2박 3일 일정 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했어요.</description>
+    </item>
+    <item>
+      <title>여수 교통 이동 — 핵심만 정리 | 골드퀸 여행노트</title>
+      <link>https://trip.gold-queen.com/yeosu/transport.html</link>
+      <guid isPermaLink="true">https://trip.gold-queen.com/yeosu/transport.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <description>여수 교통 이동 핵심 정보와 공식 출처, 일정·숙소·교통·조건을 한곳에 정리했어요.</description>
+    </item>
+  </channel>
+</rss>
