@@ -78,7 +78,10 @@ footer a{color:#e8c987;text-decoration:none;margin:0 4px}
 .city-search:focus{outline:3px solid #e8c987;outline-offset:2px;border-color:#000100}
 .city-search::placeholder{color:#8a8172}
 .city-search-field{position:relative}
-.city-search{padding:14px 58px 14px 54px}
+.city-search{padding:14px 132px 14px 54px}
+.city-search-submit{position:absolute;right:56px;top:50%;transform:translateY(-50%);height:42px;padding:0 18px;border:0;border-radius:999px;background:#c9a86a;color:#000100;font-size:16px;font-weight:800;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.city-search-submit:hover,.city-search-submit:focus-visible{background:#e8c987;outline:3px solid #000100;outline-offset:2px}
+.card{scroll-margin-top:24px}
 .city-search::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none}
 .city-search-icon{position:absolute;left:18px;top:50%;transform:translateY(-50%);width:26px;height:26px;color:#8a6d2f;pointer-events:none;display:flex}
 .city-search-icon svg{width:26px;height:26px}
@@ -91,7 +94,7 @@ footer a{color:#e8c987;text-decoration:none;margin:0 4px}
 .city-tabs a:hover{border-color:#c9a86a;transform:translateY(-1px)}
 .city-tabs a:focus-visible{outline:3px solid #e8c987;outline-offset:2px}
 .city-tabs a.active{background:#000100;border-color:#000100;color:#e8c987}
-@media(max-width:560px){.city-search{padding:13px 56px 13px 52px}.city-search-icon{left:16px}.city-tabs{gap:6px}.city-tabs a{font-size:15px;padding:9px 18px}}
+@media(max-width:560px){.city-search{padding:13px 128px 13px 52px}.city-search-submit{right:54px;padding:0 15px;font-size:15px}.city-search-icon{left:16px}.city-tabs{gap:6px}.city-tabs a{font-size:15px;padding:9px 18px}}
 
 .hero .city-tabs{margin:0 auto 18px}
 .hero .city-search-wrap{margin:0 auto 16px}
@@ -126,7 +129,7 @@ table{font-size:16.5px}
 <a href="seoul/index.html">서울</a>
 <a href="jeju/index.html">제주</a>
 </nav>
-<div class="city-search-wrap"><label for="citySearch">도시 검색</label><div class="city-search-field"><span class="city-search-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"></circle><line x1="15.5" y1="15.5" x2="21" y2="21"></line></svg></span><input class="city-search" id="citySearch" type="search" data-city-search placeholder="도시 이름 검색 (예: 부산, 서울, 제주)" autocomplete="off" aria-label="도시 이름 검색"><button type="button" class="city-search-clear" aria-label="검색어 삭제" title="검색어 삭제"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" aria-hidden="true"><line x1="5" y1="5" x2="19" y2="19"></line><line x1="19" y1="5" x2="5" y2="19"></line></svg></button></div><p class="search-status" aria-live="polite"></p></div>
+<div class="city-search-wrap"><label for="citySearch">도시 검색</label><div class="city-search-field"><span class="city-search-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"></circle><line x1="15.5" y1="15.5" x2="21" y2="21"></line></svg></span><input class="city-search" id="citySearch" type="search" data-city-search placeholder="도시 이름 검색 (예: 부산, 서울, 제주)" autocomplete="off" aria-label="도시 이름 검색"><button type="button" class="city-search-submit" aria-label="검색 실행" title="검색">검색</button><button type="button" class="city-search-clear" aria-label="검색어 삭제" title="검색어 삭제"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" aria-hidden="true"><line x1="5" y1="5" x2="19" y2="19"></line><line x1="19" y1="5" x2="5" y2="19"></line></svg></button></div><p class="search-status" aria-live="polite"></p></div>
 
 <nav class="hero-tabs" aria-label="국내 권역">
 <a href="domestic.html" class="active" aria-current="page">전체</a>
@@ -166,6 +169,20 @@ table{font-size:16.5px}
   if(!input)return;
   var clearBtn=document.querySelector('.city-search-clear');
   if(clearBtn){clearBtn.addEventListener('click',function(){input.value='';input.dispatchEvent(new Event('input',{bubbles:true}));input.focus();});}
+  var submitBtn=document.querySelector('.city-search-submit');
+  function runSearch(){
+    input.dispatchEvent(new Event('input',{bubbles:true}));
+    if(!input.value.replace(/\s+/g,'')){input.focus();return;}
+    var target=null;
+    var list=document.querySelectorAll('.card');
+    for(var i=0;i<list.length;i++){if(list[i].style.display!=='none'&&list[i].offsetParent!==null){target=list[i];break;}}
+    if(!target)target=document.querySelector('.search-status');
+    if(target){requestAnimationFrame(function(){target.scrollIntoView({behavior:'smooth',block:'start'});});}
+  }
+  if(submitBtn){submitBtn.addEventListener('click',runSearch);}
+  input.addEventListener('keydown',function(e){
+    if(e.key==='Enter'&&!e.isComposing&&e.keyCode!==229){e.preventDefault();runSearch();}
+  });
   var status=document.querySelector('.search-status');
   var cards=Array.prototype.slice.call(document.querySelectorAll('.card'));
   var rows=Array.prototype.slice.call(document.querySelectorAll('tbody tr'));
