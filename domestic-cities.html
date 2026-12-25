@@ -144,9 +144,9 @@ table{font-size:16.5px}
 <main>
 <section id="cities"><div class="sec-head"><p class="eyebrow">CITIES</p><h2 class="sec">도시를 골라보세요</h2><p class="sec-sub">각 도시마다 총정리, 2박 3일 일정, 숙소 지역, 교통, 총비용·취소 조건을 준비했어요.</p></div>
 <div class="cards">
-<article class="card"><div class="photo"><img src="https://picsum.photos/seed/trip-busan/1200/800" alt="부산 여행 이미지 (예시 사진)"><div class="label"><p class="en">BUSAN · KOREA</p><h3>부산</h3></div></div><div class="body"><p>해운대·광안리·서면 중 어디에 머무느냐에 따라 여행이 달라져요. 바다와 도심을 나눠 보는 일정이에요.</p><nav><a class="main" href="busan/index.html">부산 여행 총정리</a><a href="busan/itinerary.html">2박 3일 일정</a><a href="busan/hotel-area.html">숙소 지역</a><a href="busan/transport.html">교통</a><a href="busan/conditions.html">총비용·취소</a></nav></div></article>
-<article class="card"><div class="photo"><img src="https://picsum.photos/seed/trip-seoul/1200/800" alt="서울 여행 이미지 (예시 사진)"><div class="label"><p class="en">SEOUL · KOREA</p><h3>서울</h3></div></div><div class="body"><p>궁궐·한강·카페 골목까지, 처음 오는 분도 동선만 잘 잡으면 알차게 돌아볼 수 있어요.</p><nav><a class="main" href="seoul/index.html">서울 여행 총정리</a><a href="seoul/itinerary.html">2박 3일 일정</a><a href="seoul/hotel-area.html">숙소 지역</a><a href="seoul/transport.html">교통</a><a href="seoul/conditions.html">총비용·취소</a></nav></div></article>
-<article class="card"><div class="photo"><img src="https://picsum.photos/seed/trip-jeju/1200/800" alt="제주 여행 이미지 (예시 사진)"><div class="label"><p class="en">JEJU · KOREA</p><h3>제주</h3></div></div><div class="body"><p>렌터카 동선과 숙소 위치가 여행 만족도를 좌우해요. 동·서·남 권역을 나눠 일정 짜는 법을 정리했어요.</p><nav><a class="main" href="jeju/index.html">제주 여행 총정리</a><a href="jeju/itinerary.html">2박 3일 일정</a><a href="jeju/hotel-area.html">숙소 지역</a><a href="jeju/transport.html">교통</a><a href="jeju/conditions.html">총비용·취소</a></nav></div></article>
+<article class="card" data-search="부산 busan korea 한국 해운대 광안리 서면 바다 도심 야경 주말"><div class="photo"><img src="https://picsum.photos/seed/trip-busan/1200/800" alt="부산 여행 이미지 (예시 사진)"><div class="label"><p class="en">BUSAN · KOREA</p><h3>부산</h3></div></div><div class="body"><p>해운대·광안리·서면 중 어디에 머무느냐에 따라 여행이 달라져요. 바다와 도심을 나눠 보는 일정이에요.</p><nav><a class="main" href="busan/index.html">부산 여행 총정리</a><a href="busan/itinerary.html">2박 3일 일정</a><a href="busan/hotel-area.html">숙소 지역</a><a href="busan/transport.html">교통</a><a href="busan/conditions.html">총비용·취소</a></nav></div></article>
+<article class="card" data-search="서울 seoul korea 한국 궁궐 한강 카페 골목"><div class="photo"><img src="https://picsum.photos/seed/trip-seoul/1200/800" alt="서울 여행 이미지 (예시 사진)"><div class="label"><p class="en">SEOUL · KOREA</p><h3>서울</h3></div></div><div class="body"><p>궁궐·한강·카페 골목까지, 처음 오는 분도 동선만 잘 잡으면 알차게 돌아볼 수 있어요.</p><nav><a class="main" href="seoul/index.html">서울 여행 총정리</a><a href="seoul/itinerary.html">2박 3일 일정</a><a href="seoul/hotel-area.html">숙소 지역</a><a href="seoul/transport.html">교통</a><a href="seoul/conditions.html">총비용·취소</a></nav></div></article>
+<article class="card" data-search="제주 jeju korea 한국 렌터카 드라이브 자연 카페"><div class="photo"><img src="https://picsum.photos/seed/trip-jeju/1200/800" alt="제주 여행 이미지 (예시 사진)"><div class="label"><p class="en">JEJU · KOREA</p><h3>제주</h3></div></div><div class="body"><p>렌터카 동선과 숙소 위치가 여행 만족도를 좌우해요. 동·서·남 권역을 나눠 일정 짜는 법을 정리했어요.</p><nav><a class="main" href="jeju/index.html">제주 여행 총정리</a><a href="jeju/itinerary.html">2박 3일 일정</a><a href="jeju/hotel-area.html">숙소 지역</a><a href="jeju/transport.html">교통</a><a href="jeju/conditions.html">총비용·취소</a></nav></div></article>
 </div></section>
 <div class="sec-head"><p class="eyebrow">COMPARE</p><h2 class="sec">한눈에 보기</h2><p class="sec-sub">여행 스타일에 맞는 도시부터 열어보세요.</p></div>
 <div class="wrap"><table>
@@ -170,14 +170,32 @@ table{font-size:16.5px}
   var clearBtn=document.querySelector('.city-search-clear');
   if(clearBtn){clearBtn.addEventListener('click',function(){input.value='';input.dispatchEvent(new Event('input',{bubbles:true}));input.focus();});}
   var submitBtn=document.querySelector('.city-search-submit');
+  var CITY_INDEX=[
+    {name:'부산',en:'busan',href:'busan/index.html',keys:'부산 busan korea 한국 해운대 광안리 서면 바다 도심 야경 주말'},
+    {name:'서울',en:'seoul',href:'seoul/index.html',keys:'서울 seoul korea 한국 궁궐 한강 카페 골목'},
+    {name:'제주',en:'jeju',href:'jeju/index.html',keys:'제주 jeju korea 한국 렌터카 드라이브 자연 카페'},
+    {name:'오사카',en:'osaka',href:'osaka/index.html',keys:'오사카 osaka japan 일본 먹거리 쇼핑 교토 나라 근교'},
+    {name:'후쿠오카',en:'fukuoka',href:'fukuoka/index.html',keys:'후쿠오카 fukuoka japan 일본 공항 시내 온천 먹거리 부모님'}
+  ];
+  function goCity(city){
+    var statusEl=document.querySelector('.search-status');
+    if(statusEl)statusEl.textContent=city.name+' 페이지로 이동해요.';
+    window.location.href=city.href;
+  }
   function runSearch(){
     input.dispatchEvent(new Event('input',{bubbles:true}));
-    if(!input.value.replace(/\s+/g,'')){input.focus();return;}
-    var target=null;
-    var list=document.querySelectorAll('.card');
-    for(var i=0;i<list.length;i++){if(list[i].style.display!=='none'&&list[i].offsetParent!==null){target=list[i];break;}}
-    if(!target)target=document.querySelector('.search-status');
-    if(target){requestAnimationFrame(function(){target.scrollIntoView({behavior:'smooth',block:'start'});});}
+    var raw=input.value.replace(/^\s+|\s+$/g,'');
+    var q=norm(raw);
+    if(!q){input.focus();return;}
+    var exact=CITY_INDEX.filter(function(c){return norm(c.name)===q||norm(c.en)===q||norm(chosung(c.name))===q;});
+    if(exact.length===1){goCity(exact[0]);return;}
+    var prefix=CITY_INDEX.filter(function(c){return norm(c.name).indexOf(q)===0||norm(c.en).indexOf(q)===0||norm(chosung(c.name)).indexOf(q)===0;});
+    if(prefix.length===1){goCity(prefix[0]);return;}
+    var matches=CITY_INDEX.filter(function(c){return match(c.keys,q);});
+    if(matches.length===1){goCity(matches[0]);return;}
+    if(matches.length>1){window.location.href='search.html?q='+encodeURIComponent(raw);return;}
+    var statusEl=document.querySelector('.search-status');
+    if(statusEl){statusEl.textContent='검색 결과가 없어요. 다른 도시명으로 검색해 보세요.';requestAnimationFrame(function(){statusEl.scrollIntoView({behavior:'smooth',block:'center'});});}
   }
   if(submitBtn){submitBtn.addEventListener('click',runSearch);}
   input.addEventListener('keydown',function(e){
@@ -192,7 +210,7 @@ table{font-size:16.5px}
   function match(text,q){var t=norm(text);return t.indexOf(q)>-1||norm(chosung(text)).indexOf(q)>-1;}
   input.addEventListener('input',function(){
     var q=norm(input.value),visible=0;
-    cards.forEach(function(card){var show=!q||match(card.textContent,q);card.style.display=show?'':'none';if(show)visible++;});
+    cards.forEach(function(card){var show=!q||match(card.textContent+' '+(card.getAttribute('data-search')||''),q);card.style.display=show?'':'none';if(show)visible++;});
     rows.forEach(function(row){row.style.display=(!q||match(row.textContent,q))?'':'none';});
     if(status){status.textContent=!q?'':(visible?('검색 결과 '+visible+'개 도시가 보여요.'):'검색 결과가 없어요. 다른 도시명으로 검색해 보세요.');}
   });
