@@ -84,13 +84,21 @@ footer a{color:#e8c987;text-decoration:none;margin:0 4px}
 .city-search{width:100%;font-size:17px;line-height:1.5;padding:14px 22px;border:2px solid #c9a86a;border-radius:999px;background:#fff;color:#191919;box-shadow:0 6px 24px rgba(20,16,8,.08);-webkit-appearance:none;appearance:none}
 .city-search:focus{outline:3px solid #e8c987;outline-offset:2px;border-color:#000100}
 .city-search::placeholder{color:#8a8172}
+.city-search-field{position:relative}
+.city-search{padding:14px 58px 14px 54px}
+.city-search::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none}
+.city-search-icon{position:absolute;left:18px;top:50%;transform:translateY(-50%);width:26px;height:26px;color:#8a6d2f;pointer-events:none;display:flex}
+.city-search-icon svg{width:26px;height:26px}
+.city-search-clear{position:absolute;right:8px;top:50%;transform:translateY(-50%);width:42px;height:42px;border:0;border-radius:50%;background:#000100;color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
+.city-search-clear svg{width:22px;height:22px}
+.city-search-clear:hover,.city-search-clear:focus-visible{background:#8a6d2f;outline:3px solid #e8c987;outline-offset:2px}
 .search-status{min-height:1.6em;margin:10px 0 0;font-size:15px;color:#666}
 .city-tabs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:0 auto 22px;max-width:760px}
 .city-tabs a{text-decoration:none;font-size:15.5px;font-weight:800;line-height:1.5;padding:9px 22px;border-radius:999px;border:1.5px solid #ddd6c8;color:#333;background:#fff;transition:border-color .2s,transform .2s}
 .city-tabs a:hover{border-color:#c9a86a;transform:translateY(-1px)}
 .city-tabs a:focus-visible{outline:3px solid #e8c987;outline-offset:2px}
 .city-tabs a.active{background:#000100;border-color:#000100;color:#e8c987}
-@media(max-width:560px){.city-search{padding:13px 18px}.city-tabs{gap:6px}.city-tabs a{font-size:15px;padding:9px 18px}}
+@media(max-width:560px){.city-search{padding:13px 56px 13px 52px}.city-search-icon{left:16px}.city-tabs{gap:6px}.city-tabs a{font-size:15px;padding:9px 18px}}
 
 /* PC wide layout (1024px+) */
 @media(min-width:1024px){
@@ -124,7 +132,7 @@ table{font-size:16.5px}
 <a href="japan.html">일본<span class="cnt">2</span></a>
 <a href="china.html">중국<span class="warn" title="여행경보 지역 포함">⚠</span></a>
 </nav>
-<div class="city-search-wrap"><label for="citySearch">도시 검색</label><input class="city-search" id="citySearch" type="search" data-city-search placeholder="도시 이름 검색 (예: 오사카, 후쿠오카)" autocomplete="off" aria-label="도시 이름 검색"><p class="search-status" aria-live="polite"></p></div>
+<div class="city-search-wrap"><label for="citySearch">도시 검색</label><div class="city-search-field"><span class="city-search-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"></circle><line x1="15.5" y1="15.5" x2="21" y2="21"></line></svg></span><input class="city-search" id="citySearch" type="search" data-city-search placeholder="도시 이름 검색 (예: 오사카, 후쿠오카)" autocomplete="off" aria-label="도시 이름 검색"><button type="button" class="city-search-clear" aria-label="검색어 삭제" title="검색어 삭제"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" aria-hidden="true"><line x1="5" y1="5" x2="19" y2="19"></line><line x1="19" y1="5" x2="5" y2="19"></line></svg></button></div><p class="search-status" aria-live="polite"></p></div>
 <div class="cards" id="cityCards">
 <article class="card"><div class="photo"><img src="https://picsum.photos/seed/trip-osaka/1200/800" alt="오사카 여행 이미지 (예시 사진)"><div class="label"><p class="en">OSAKA · JAPAN</p><h3>오사카</h3></div></div><div class="body"><p>먹거리와 쇼핑, 교토·나라 근교까지 한 번에 묶기 좋아요. 숙소 지역을 먼저 정하면 동선이 훨씬 쉬워져요.</p><nav><a class="main" href="osaka/index.html">오사카 여행 총정리</a><a href="osaka/itinerary.html">2박 3일 일정</a><a href="osaka/hotel-area.html">숙소 지역</a><a href="osaka/transport.html">교통</a><a href="osaka/conditions.html">총비용·취소</a></nav></div></article>
 <article class="card"><div class="photo"><img src="https://picsum.photos/seed/trip-fukuoka/1200/800" alt="후쿠오카 여행 이미지 (예시 사진)"><div class="label"><p class="en">FUKUOKA · JAPAN</p><h3>후쿠오카</h3></div></div><div class="body"><p>공항에서 시내까지 가깝고 온천·먹거리를 짧게 즐기기 좋은 도시예요. 부모님과 2박 3일 일정으로 많이 찾아요.</p><nav><a class="main" href="fukuoka/index.html">후쿠오카 여행 총정리</a><a href="fukuoka/itinerary.html">2박 3일 일정</a><a href="fukuoka/hotel-area.html">숙소 지역</a><a href="fukuoka/transport.html">교통</a><a href="fukuoka/conditions.html">총비용·취소</a></nav></div></article>
@@ -148,6 +156,8 @@ table{font-size:16.5px}
 (function(){
   var input=document.querySelector('[data-city-search]');
   if(!input)return;
+  var clearBtn=document.querySelector('.city-search-clear');
+  if(clearBtn){clearBtn.addEventListener('click',function(){input.value='';input.dispatchEvent(new Event('input',{bubbles:true}));input.focus();});}
   var status=document.querySelector('.search-status');
   var cards=Array.prototype.slice.call(document.querySelectorAll('.card'));
   var rows=Array.prototype.slice.call(document.querySelectorAll('tbody tr'));
